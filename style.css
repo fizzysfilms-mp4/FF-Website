@@ -23,9 +23,8 @@ max-width: 100%;
 overflow-x: hidden;
 }
 body {
-margin-top: 60px;
 padding: 0;
-background-color: rgb(255, 255, 255);
+background-color: white;
 }
 
 
@@ -54,10 +53,10 @@ h4 {
    font-size: 3rem;
    color:rgb(0, 45, 80);
 }
+
 .main-nav {
    height:60px;
    display: flex;
-   background-color:  rgb(0, 45, 80);;
    align-items: center;
    position: fixed;
    width: 100%;
@@ -84,7 +83,9 @@ h4 {
    font-size: 3rem;
    margin-right: auto;
    margin-left: auto;
+   mix-blend-mode: difference;
 }
+
 nav a:hover {
    background-color: lightskyblue;
    color:  rgb(0, 45, 80);;
@@ -99,7 +100,7 @@ nav a:hover {
    display: none;
 }
 #logo {
-   display: none;
+   mix-blend-mode: difference;
 }
 .hero {
    display: flex;
@@ -442,9 +443,10 @@ main {
    flex-direction: column;
 }
 .main-nav {
-   margin-bottom: 10rem;
+   margin-bottom: 0rem;
    width: 100%;
    box-sizing: border-box;
+   mix-blend-mode: difference;
 }
 .links-container {
    flex-direction: column;
@@ -462,7 +464,6 @@ main {
    display:block;
    margin-right: auto;
    padding: 0 10px;
-   background-color: transparent;
 }
 .main-nav a {
    box-sizing: border-box;
@@ -471,6 +472,8 @@ main {
    padding:40px 30px;
    justify-content: flex-start;
    font-size: 8rem;
+   mix-blend-mode: difference;
+   background: transparent;
 
 }
 .open-sidebar-button, .close-sidebar-button {

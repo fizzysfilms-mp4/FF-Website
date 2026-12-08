@@ -64,7 +64,7 @@ h4 {
   z-index: 10;
   top: 0;
   right: 0;
-  background-color: #111;
+  background-color: black;
   overflow-x: hidden;
   transition: 0.5s;
   padding-top: 60px;
@@ -89,11 +89,15 @@ h4 {
 .sidenav a {
   padding: 8px 8px 8px 32px;
   text-decoration: none;
-  font-size: 25px;
+  font-size: 30px;
   color: #818181;
   display: block;
   transition: 0.3s;
+  text-align: center;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  padding-bottom: 10rem;
 }
+
 
 .sidenav a:hover {
   color: #f1f1f1;
@@ -152,37 +156,11 @@ nav a:hover {
    display: none;
 }
 */
-.hero {
-   display: flex;
-   flex-direction: row;
-   justify-content: space-evenly;
-}
-.hero h4{
-   display:none;
-}
+
 video {
    width:150rem;
    height:auto;
    display: block;
-}
-   
-
-.intro-text {
-   padding: 2rem;
-}
-#hero-image {
-   width: 50rem;
-   height: 30rem;
-   padding-top: 150px;
-   margin-right:8rem;
-}
-.hero #hero-video {
-   width:100%;
-   height:auto;
-   padding-top: 125px;
-}
-.intro-text-mobile  {
-   display:none;
 }
 .about-me-container {
    display:flex;
@@ -489,6 +467,10 @@ main {
   text-align: center;      
   min-height: 100vh;        
 }
+#horizontal {
+   width:80rem;
+   height:auto;
+}
 /*
 .main-nav {
    width: 100%;
@@ -543,28 +525,6 @@ main {
    z-index: 9;
 }
 */
-.hero h4{
-   display:flex;
-   z-index: 2;
-
-}
-
-.intro-text {
-   display:none;
-   z-index: 2;
-}
-#hero-image {
-   width: 80rem;
-   height: auto;
-   justify-self: center;
-   align-self: center;
-   padding-bottom: 1rem;
-   padding-top: 50rem;
-   margin-right:0; 
-   z-index: 2;
-}
-
-
 #closeup {
    width:50%;
    height:auto;

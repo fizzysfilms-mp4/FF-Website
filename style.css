@@ -235,24 +235,16 @@ video {
    
 }
 .sliding-background img {
-   width:100rem;
+   width:80rem;
    height: 100%;
    animation: spin 7s linear infinite;
 }
 
 @keyframes spin {
    from {translate:0;}
-   to {translate:-110%;}
+   to {translate:-114%;}
 }
-#portfolio-png {
-   width:90%;
-   height:auto;
-   object-fit: cover;
-   padding-top: 90px;
-   gap:0;
-   margin-left: auto;
-   margin-right: auto;
-}
+
 
 .portfolio-nav {
    display:flex;

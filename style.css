@@ -261,6 +261,7 @@ video {
    gap: 5px;
 }
 .portfolio-nav a {
+   padding: 20px 30px;
    height: 5rem;
    display:flex;
    align-items: center;
@@ -287,6 +288,29 @@ video {
    background-color: white;
    color: black;
 }
+.button {
+   display: flex;
+   width:100%;
+   justify-content: center;
+   padding-top: 2rem;
+}
+
+.button a {
+   font-family: "trade-gothic-next-compressed", sans-serif;
+   font-weight: 800;
+   font-style: normal;
+   font-size: 30px;
+   text-decoration: none;
+   color:rgb(251, 251, 251);
+   background-image: linear-gradient(to right, rgb(0, 26, 143),rgb(0, 162, 255),rgb(0, 26, 143));
+   background-size: 400%;
+   background-position:left;
+   animation: portfolio-animation 8s infinite alternate;
+   box-shadow: 3px 2px 5px rgb(20, 20, 20);
+   padding: 2rem 4rem;
+   border-radius: 2px;
+   text-align: center;
+}
 .videos {
    display: flex;
    flex-direction: column;
@@ -302,6 +326,64 @@ video {
    height:auto;
 
 }
+.packages {
+   display:flex;
+   flex-direction: row;
+   width: 90rem;
+   margin-top: 30px;
+   justify-items: center;
+   justify-content: space-between;
+}
+.highlights, .standard, .premium {
+   flex:1;
+   margin-bottom: 20px;
+   width: 20rem;
+   margin-right: 20px;
+}
+.h-content h2, .s-content h2,.p-content h2 {
+   font-size: 4rem;
+   margin-left: -2rem;
+
+}
+.h-content h3, .s-content h3, .p-content h3 {
+   margin-bottom: 3rem;
+   font-size: 4rem;
+   margin-left: -2rem;
+}
+.p-content, .s-content, .h-content {
+   display:list-item;
+   font-family: "oswald", sans-serif;
+   font-size: 3rem;
+   text-align: left;
+   padding-left:45px;
+   padding-right: 5px;
+   padding-bottom: 15px;
+   padding-top: 15px;
+   overflow: hidden;
+   background-color: rgb(91, 182, 227);
+   color: black;
+   box-shadow: -1px 1px 3px rgb(37, 37, 37);
+   border-radius: 10px;
+}
+.most-recent h4 {
+   margin-bottom: 2rem;
+   margin-top: 4rem;
+}
+.form {
+   display:flex;
+   justify-content: center;
+   width:100%;
+   height:auto;
+   box-sizing: border-box;
+   min-height: 100vh;
+}
+.form iframe {
+   width: 100%;
+   max-width: 640px;
+   height:1700px;
+}
+
+
 #social-media-title {
    width:400px;
    height:auto;
@@ -502,6 +584,20 @@ main {
    font-size: 10rem;
    width: 75rem;
    height:4rem;
+   display:flex;
+   align-items: center;
+   text-decoration: none;
+   color: white;
+   background-image: linear-gradient(to right, rgb(0, 26, 143),rgb(0, 162, 255),rgb(0, 26, 143));;
+   background-size: 400%;
+   background-position:left;
+   animation: portfolio-animation 8s infinite alternate;
+   font-family: "trade-gothic-next-compressed", sans-serif;
+   font-weight: 800;
+   font-style: normal;
+   margin:2rem;
+   border-radius: 2px;
+   justify-content: center;
 }
 .portfolio-nav a:hover {
    background-color: white;
@@ -628,7 +724,19 @@ main h4{
    margin-bottom: 10rem;
 
 }
-
+.form {
+   display:flex;
+   justify-content: center;
+   width:100%;
+   height:auto;
+   box-sizing: border-box;
+   min-height: 100vh;
+}
+.form iframe {
+   width: 100%;
+   max-width: 640px;
+   height:2000px;
+}
 #contact-png {
    display: block;
    width:50%;
